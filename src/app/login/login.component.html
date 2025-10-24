@@ -1,0 +1,8 @@
+
+<form #useform="ngForm" (ngSubmit)="receberDados()">
+
+    <input type="text" name="email" class="form-control" id="staticUsuario" placeholder="email" [(ngModel)]="userModel.email">
+    <input type="password" name="password" class="form-control" id="inputpassword2" placeholder="senha" [(ngModel)]="userModel.password">
+    <button type="submit">Login</button>
+    
+</form>
